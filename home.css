@@ -111,6 +111,10 @@ p { margin: 0; }
 .legend li::before { content: ""; width: 16px; height: 11px; background: var(--flag); clip-path: polygon(0 0, 100% 0, 78% 50%, 100% 100%, 0 100%); }
 .stage-note { margin-top: 18px; font-size: 14px; color: var(--muted); }
 
+/* ---------- film ---------- */
+.film { padding: 88px 0 0; }
+.film video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; margin-top: 32px; background: #000; border: 1px solid var(--rule); box-shadow: 0 24px 60px rgba(0, 0, 0, .55); }
+
 /* ---------- proof ---------- */
 .proof { padding: 104px 0; }
 .proof-grid { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: 48px; align-items: start; margin-top: 44px; }
