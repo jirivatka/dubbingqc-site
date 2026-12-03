@@ -10,9 +10,12 @@
 <link rel="icon" href="favicon-32.png" sizes="32x32">
 <link rel="icon" href="icon-512.png" sizes="512x512">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
+@font-face { font-family: "Slate"; font-weight: 100 900; font-display: swap; src: url("fonts/sofia-sans-extra-condensed-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Slate"; font-weight: 100 900; font-display: swap; src: url("fonts/sofia-sans-extra-condensed-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Body"; font-weight: 100 900; font-display: swap; src: url("fonts/sofia-sans-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Body"; font-weight: 100 900; font-display: swap; src: url("fonts/sofia-sans-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "TC"; font-weight: 500; font-display: swap; src: url("fonts/jetbrains-mono-500-latin.woff2") format("woff2"); }
 :root {
   --bg: #faf7f1;
   --surface: #ffffff;
@@ -65,7 +68,7 @@
 body {
   background: var(--bg);
   color: var(--ink);
-  font: 16px/1.6 "IBM Plex Sans", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font: 16px/1.6 "Body", -apple-system, "Helvetica Neue", Arial, sans-serif;
   padding-inline: 20px;
   padding-block: 0 64px;
 }
@@ -98,19 +101,19 @@ header.top {
 }
 .appicon svg { width: 40px; height: 40px; }
 h1 {
-  font-family: "Barlow Semi Condensed", "Arial Narrow", sans-serif;
+  font-family: "Slate", "Arial Narrow", sans-serif;
   font-weight: 700; font-size: 44px; line-height: 1; margin: 0; letter-spacing: 0.2px;
 }
 .sub { color: var(--muted); margin: 6px 0 0; font-size: 15px; }
 .meta { display: flex; flex-wrap: wrap; gap: 8px; }
 .chip {
-  font: 500 12.5px/1 "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  font: 500 12.5px/1 "TC", ui-monospace, Menlo, monospace;
   padding: 7px 10px; border-radius: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--muted);
 }
 .chip strong { color: var(--ink); font-weight: 500; }
 
 nav.toc { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 24px); align-self: start; font-size: 14px; }
-nav.toc p { font: 600 11px/1 "IBM Plex Sans", sans-serif; text-transform: uppercase; letter-spacing: 1.2px; color: var(--muted); margin: 0 0 12px; }
+nav.toc p { font: 600 11px/1 "Body", sans-serif; text-transform: uppercase; letter-spacing: 1.2px; color: var(--muted); margin: 0 0 12px; }
 nav.toc ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; counter-reset: s; }
 nav.toc a { display: block; padding: 5px 10px; border-radius: 6px; color: var(--ink); text-decoration: none; }
 nav.toc a:hover, nav.toc a:focus-visible { background: var(--accent-soft); color: var(--accent); outline: none; }
@@ -119,7 +122,7 @@ main { min-width: 0; }
 section { padding-block: 8px 28px; border-bottom: 1px solid var(--line); margin-bottom: 28px; }
 section:last-child { border-bottom: 0; }
 h2 {
-  font-family: "Barlow Semi Condensed", "Arial Narrow", sans-serif;
+  font-family: "Slate", "Arial Narrow", sans-serif;
   font-weight: 600; font-size: 30px; line-height: 1.15; margin: 0 0 14px; text-wrap: balance;
 }
 h3 { font-size: 17px; font-weight: 600; margin: 26px 0 8px; }
@@ -128,9 +131,9 @@ p { margin: 0 0 12px; }
 ul, ol { margin: 0 0 14px; padding-left: 22px; }
 li { margin-bottom: 6px; }
 a { color: var(--accent); }
-code, .mono { font: 14px/1.4 "IBM Plex Mono", ui-monospace, Menlo, monospace; }
+code, .mono { font: 14px/1.4 "TC", ui-monospace, Menlo, monospace; }
 code { background: var(--code-bg); padding: 1px 5px; border-radius: 4px; }
-kbd { font: 500 13px "IBM Plex Mono", monospace; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; padding: 0 5px; background: var(--surface); }
+kbd { font: 500 13px "TC", monospace; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; padding: 0 5px; background: var(--surface); }
 .ui { font-weight: 600; }
 
 .lead { font-size: 18px; line-height: 1.55; max-width: 64ch; }
@@ -148,7 +151,7 @@ kbd { font: 500 13px "IBM Plex Mono", monospace; border: 1px solid var(--line); 
 .steps > li::before {
   counter-increment: step; content: counter(step);
   position: absolute; left: 0; top: 1px; width: 26px; height: 26px; border-radius: 50%;
-  background: var(--accent); color: var(--bg); font: 600 13px/26px "IBM Plex Sans", sans-serif; text-align: center;
+  background: var(--accent); color: var(--bg); font: 600 13px/26px "Body", sans-serif; text-align: center;
 }
 
 .tablewrap { overflow-x: auto; margin: 12px 0 18px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
@@ -158,15 +161,15 @@ tr:last-child td { border-bottom: 0; }
 th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.8px; color: var(--muted); font-weight: 600; background: var(--code-bg); }
 td.mk { white-space: nowrap; }
 .marker {
-  font: 500 12.5px/1 "IBM Plex Mono", monospace; display: inline-block; padding: 4px 7px; border-radius: 4px;
+  font: 500 12.5px/1 "TC", monospace; display: inline-block; padding: 4px 7px; border-radius: 4px;
   background: var(--marker-soft); color: var(--ink); border-left: 3px solid var(--marker);
 }
-.tag { font: 600 11px/1 "IBM Plex Sans", sans-serif; letter-spacing: 0.6px; text-transform: uppercase; padding: 3px 6px; border-radius: 4px; }
+.tag { font: 600 11px/1 "Body", sans-serif; letter-spacing: 0.6px; text-transform: uppercase; padding: 3px 6px; border-radius: 4px; }
 .tag.b { background: var(--warn-soft); color: var(--warn); }
 .tag.m { background: var(--marker-soft); color: var(--marker); }
 .tag.r { background: var(--accent-soft); color: var(--accent); }
 
-.files { font: 14px/1.7 "IBM Plex Mono", monospace; background: var(--code-bg); border-radius: 8px; padding: 12px 16px; overflow-x: auto; white-space: pre; margin: 10px 0 16px; }
+.files { font: 14px/1.7 "TC", monospace; background: var(--code-bg); border-radius: 8px; padding: 12px 16px; overflow-x: auto; white-space: pre; margin: 10px 0 16px; }
 
 .checklist { list-style: none; padding-left: 0; }
 .checklist li { padding-left: 28px; position: relative; }
@@ -223,14 +226,14 @@ html { scroll-behavior: smooth; }
 
 <style>
   .sitenav { max-width: 1080px; margin: 0 auto; padding: 18px 24px 0; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
-  .sitenav a.mark { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 16px; color: var(--ink); text-decoration: none; font-family: "Barlow Semi Condensed", sans-serif; }
+  .sitenav a.mark { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 16px; color: var(--ink); text-decoration: none; font-family: "Slate", sans-serif; }
   .sitenav a.mark img { width: 26px; height: 26px; border-radius: 6px; display: block; }
   .sitenav nav { display: flex; gap: 18px; font-size: 14px; }
   .sitenav nav a { color: var(--muted); text-decoration: none; }
   .sitenav nav a:hover { color: var(--accent); }
   .pdfbar { max-width: 1080px; margin: 14px auto 0; padding: 0 24px; }
   .pdfbar a.pdfbtn {
-    display: inline-flex; align-items: center; gap: 8px; font: 600 13.5px "IBM Plex Sans", sans-serif;
+    display: inline-flex; align-items: center; gap: 8px; font: 600 13.5px "Body", sans-serif;
     background: var(--accent-soft); color: var(--accent); border-radius: 8px; padding: 9px 14px; text-decoration: none;
   }
   .pdfbar a.pdfbtn:hover { opacity: 0.85; }
@@ -250,10 +253,10 @@ html { scroll-behavior: smooth; }
 <body id="top">
 
 <div class="sitenav">
-  <a class="mark" href="index.html"><img src="icon-512.png" alt="">Dubbing QC</a>
+  <a class="mark" href="./"><img src="icon-512.png" alt="">Dubbing QC</a>
   <nav>
-    <a href="index.html#checks">What it checks</a>
-    <a href="index.html#export">Export</a>
+    <a href="./#checks">What it checks</a>
+    <a href="./#export">Export</a>
     <a href="manual.html">Manual</a>
     <a href="forum/">Support</a>
     <a href="privacy.html">Privacy</a>
@@ -379,7 +382,7 @@ html { scroll-behavior: smooth; }
       </ul>
       <div class="shotwrap">
         <a class="shot" href="extra-screenshots/shot-fileqc-details.png" data-caption="Details opens the full File QC list: sample rate, bit depth, programme length, loudness, peaks, clipping, channel layout, file naming and room tone, both versions side by side.">
-          <img src="extra-screenshots/shot-fileqc-details.png" alt="The File QC Details popover: a table of format, loudness and naming checks for the OV and dub, almost all passing." loading="lazy">
+          <img src="extra-screenshots/shot-fileqc-details.png" width="3316" height="2114" alt="The File QC Details popover: a table of format, loudness and naming checks for the OV and dub, almost all passing." loading="lazy">
         </a>
         <p class="shotcap">The File QC strip's Details popover, from a real 55-minute episode.</p>
       </div>
@@ -389,7 +392,7 @@ html { scroll-behavior: smooth; }
         <li><strong>Missing efforts</strong> (breaths, laughs, reactions): the 20 most audible become main markers; all the others, often 250 or more, go into an <em>effort review</em> file.
           <div class="shotwrap">
             <a class="shot" href="extra-screenshots/shot-filtered-missing-effort.png" data-caption="Clicking the Missing effort tile filters the table to just those findings — session timecode, length and what the audio measured, ready to step through against picture.">
-              <img src="extra-screenshots/shot-filtered-missing-effort.png" alt="Findings table filtered to Missing effort, showing timecode, length and the measured detail for each one." loading="lazy">
+              <img src="extra-screenshots/shot-filtered-missing-effort.png" width="3316" height="2114" alt="Findings table filtered to Missing effort, showing timecode, length and the measured detail for each one." loading="lazy">
             </a>
             <p class="shotcap">Click any tile to filter the table to just that check.</p>
           </div>
@@ -405,7 +408,7 @@ html { scroll-behavior: smooth; }
       <p><span class="ui">Export</span> writes everything into one folder named after the dub. The arrow next to it offers smaller sets:</p>
       <div class="shotwrap">
         <a class="shot" href="extra-screenshots/shot-export-menu.png" data-caption="The arrow next to Export: everything, a DAW-specific bundle with the PDF, the PDF alone, or markers only in either format.">
-          <img src="extra-screenshots/shot-export-menu.png" alt="The Export options menu, listing Everything, Pro Tools/Logic plus PDF, Nuendo/Cubase plus PDF, PDF report only, and markers-only variants." loading="lazy">
+          <img src="extra-screenshots/shot-export-menu.png" width="3374" height="2114" alt="The Export options menu, listing Everything, Pro Tools/Logic plus PDF, Nuendo/Cubase plus PDF, PDF report only, and markers-only variants." loading="lazy">
         </a>
         <p class="shotcap">The Export arrow's full menu.</p>
       </div>
@@ -469,7 +472,7 @@ html { scroll-behavior: smooth; }
       <p>Any profile other than <span class="ui">Measured defaults</span> is printed as <strong>custom, unverified</strong> everywhere it shows up — the header badge, the PDF, the marker README. A loosened or custom run can never be mistaken for the standard one.</p>
       <div class="shotwrap" style="max-width:420px;">
         <a class="shot" href="extra-screenshots/shot-settings-thresholds.png" data-caption="Settings › Thresholds: the delivery-profile library, with every check's on/off switch below.">
-          <img src="extra-screenshots/shot-settings-thresholds.png" alt="The Thresholds settings panel: the delivery-profile picker, Duplicate/Export/Import buttons, and a list of check toggles." loading="lazy">
+          <img src="extra-screenshots/shot-settings-thresholds.png" width="1120" height="1680" alt="The Thresholds settings panel: the delivery-profile picker, Duplicate/Export/Import buttons, and a list of check toggles." loading="lazy">
         </a>
         <p class="shotcap">The delivery-profile library in Settings › Thresholds.</p>
       </div>
@@ -487,7 +490,7 @@ html { scroll-behavior: smooth; }
       <p>With the marker name you'll see in your session, and how accurate it has measured so far.</p>
       <div class="shotwrap">
         <a class="shot" href="extra-screenshots/shot-filtered-reverb.png" data-caption="Filtered to Reverb differs: 22 findings on a real episode, each with the measured side-channel gap between the OV and the dub.">
-          <img src="extra-screenshots/shot-filtered-reverb.png" alt="Findings table filtered to Reverb differs, with the measured dB gap between OV and dub for each flagged line." loading="lazy">
+          <img src="extra-screenshots/shot-filtered-reverb.png" width="3316" height="2114" alt="Findings table filtered to Reverb differs, with the measured dB gap between OV and dub for each flagged line." loading="lazy">
         </a>
         <p class="shotcap">Reverb differs, filtered: every flag carries its own measurement, not just a yes/no.</p>
       </div>
