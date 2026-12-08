@@ -32,15 +32,18 @@ Re-run that (and re-copy the source file) whenever the app's manual changes.
 
 A tiny static feed the app polls (at most once a day) to tell a currently-licensed user a newer version exists —
 see `UpdateCheckManager` in the app's own repo. Not an App Store/Sparkle-style auto-updater, just a version number
-and a link; the app never downloads anything from it. `{"version": "...", "url": "..."}`.
+and a link; the app never downloads anything from it. `{"version": "...", "url": "...", "notes": {...}}`.
 
-**On every release:** create the GitHub Release and upload the notarised DMG under the fixed name
-**`Dubbing-QC.dmg`** (copy it to that name first; GitHub turns spaces in a file name into dots). Every download link
-points at `releases/latest/download/Dubbing-QC.dmg`: this file's `url`, the redpixl.dev account page and the
-redpixl.dev Dubbing QC page. So "latest" always serves the newest build and none of those links change. Then bump
-`version` here. Leaving it stale means licensed users never hear about the update; bumping it before the release
-exists sends them to a download that's still the old build. Check what's attached with
-`gh release view <tag> --json assets` rather than assuming.
+`notes` (`{"en": [...], "cs": [...]}`) are the release notes. Older apps ignore them; redpixl.dev's daily cron
+(redpixl-licensing `src/offline-updates.ts`) puts them in the update email to offline-licence customers, whose Macs
+never see this feed.
+
+**On every release: run `scripts/publish.sh` in the app repo** (after `scripts/release.sh`). It uploads the DMG to a
+new GitHub Release under the fixed name **`Dubbing-QC.dmg`** plus a versioned copy, waits until
+`releases/latest/download/Dubbing-QC.dmg` serves it, then writes this file (English notes from the app's What's New,
+Czech typed in) and pushes. Every download link points at `releases/latest/download/Dubbing-QC.dmg`: this file's
+`url`, the redpixl.dev account page and the redpixl.dev Dubbing QC page, so none of them change. Bumping `version`
+before the release exists would send people to the old build; the script's order prevents that.
 
 ## Support forum
 
