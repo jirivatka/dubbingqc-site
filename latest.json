@@ -1,4 +1,14 @@
 {
-  "version": "1.0.1",
-  "url": "https://github.com/jirivatka/dubbingqc-site/releases/latest/download/Dubbing-QC.dmg"
+  "version": "1.0.2",
+  "url": "https://github.com/jirivatka/dubbingqc-site/releases/latest/download/Dubbing-QC.dmg",
+  "notes": {
+    "en": [
+      "Check for Updates: Choose Check for Updates… in the Dubbing QC menu to see if a newer version is out. The app also looks once a day on its own.",
+      "Intel Macs: The laughter and walla checks now run reliably on every Intel Mac."
+    ],
+    "cs": [
+      "Kontrola aktualizací: v menu Dubbing QC zvolte Check for Updates… a uvidíte, zda je k dispozici novější verze. Aplikace to navíc jednou denně zkontroluje sama.",
+      "Macy s procesorem Intel: kontrola smíchu a walla nyní spolehlivě běží na všech Macích s procesorem Intel."
+    ]
+  }
 }
