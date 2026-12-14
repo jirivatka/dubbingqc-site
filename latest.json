@@ -1,14 +1,14 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "url": "https://github.com/jirivatka/dubbingqc-site/releases/latest/download/Dubbing-QC.dmg",
   "notes": {
     "en": [
-      "Check for Updates: Choose Check for Updates… in the Dubbing QC menu to see if a newer version is out. The app also looks once a day on its own.",
-      "Intel Macs: The laughter and walla checks now run reliably on every Intel Mac."
+      "New Check: File ▸ New Check (⌘N) clears the window for the next episode without quitting. Project details, frame rate and language stay.",
+      "Fresh results: Dropping a new OV or dub folder clears the previous episode's findings."
     ],
     "cs": [
-      "Kontrola aktualizací: v menu Dubbing QC zvolte Check for Updates… a uvidíte, zda je k dispozici novější verze. Aplikace to navíc jednou denně zkontroluje sama.",
-      "Macy s procesorem Intel: kontrola smíchu a walla nyní spolehlivě běží na všech Macích s procesorem Intel."
+      "Nová kontrola: v menu File zvolte New Check (⌘N) a okno se vyčistí pro další epizodu bez ukončení aplikace. Údaje o projektu, snímková frekvence a jazyk zůstanou.",
+      "Čerstvé výsledky: po vložení nové složky originálu nebo dabingu zmizí nálezy předchozí epizody."
     ]
   }
 }
